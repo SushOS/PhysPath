@@ -1,0 +1,186 @@
+{
+  "config": {
+    "seeds": 3,
+    "samples": 96,
+    "horizon": 12,
+    "dt": 0.1,
+    "paths": [
+      "straight",
+      "s_curve",
+      "arc",
+      "slalom"
+    ],
+    "domains": [
+      "nominal_like",
+      "delayed",
+      "low_traction"
+    ],
+    "training_seed": 7,
+    "training_samples": 15000,
+    "holdout_seed": 91
+  },
+  "models": {
+    "pursuit": {
+      "n": 36,
+      "success": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "rms_cte_m": {
+        "mean": 0.025922568713913838,
+        "std": 0.01823750868362548
+      },
+      "max_cte_m": {
+        "mean": 0.04581364930353264,
+        "std": 0.029516919640545508
+      },
+      "final_error_m": {
+        "mean": 0.026592952763868083,
+        "std": 0.010026795771215955
+      },
+      "terminal_overshoot_m": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "duration_s": {
+        "mean": 17.424999999999997,
+        "std": 5.910106356306724
+      },
+      "progress_fraction": {
+        "mean": 0.9954263219542882,
+        "std": 0.0013293476940998933
+      },
+      "mean_controller_ms": {
+        "mean": 0.023624472850621286,
+        "std": 0.006453010672023415
+      }
+    },
+    "nominal_mpc": {
+      "n": 36,
+      "success": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "rms_cte_m": {
+        "mean": 0.04226197995065296,
+        "std": 0.025103758201175913
+      },
+      "max_cte_m": {
+        "mean": 0.0863741841395193,
+        "std": 0.06000994623162203
+      },
+      "final_error_m": {
+        "mean": 0.05383940683934298,
+        "std": 0.020391011470851855
+      },
+      "terminal_overshoot_m": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "duration_s": {
+        "mean": 14.744444444444447,
+        "std": 3.189755426759187
+      },
+      "progress_fraction": {
+        "mean": 0.9906140501330779,
+        "std": 0.0035592460947265784
+      },
+      "mean_controller_ms": {
+        "mean": 0.8440436626968573,
+        "std": 0.07146143885017757
+      }
+    },
+    "residual_no_history": {
+      "n": 36,
+      "success": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "rms_cte_m": {
+        "mean": 0.03616922829961137,
+        "std": 0.024498863721178345
+      },
+      "max_cte_m": {
+        "mean": 0.07401909132055993,
+        "std": 0.04631336063685505
+      },
+      "final_error_m": {
+        "mean": 0.047150914640936556,
+        "std": 0.01369912018294117
+      },
+      "terminal_overshoot_m": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "duration_s": {
+        "mean": 12.661111111111111,
+        "std": 2.396339801539933
+      },
+      "progress_fraction": {
+        "mean": 0.9920659635459218,
+        "std": 0.0027640030047703943
+      },
+      "mean_controller_ms": {
+        "mean": 1.0096945056893838,
+        "std": 0.07352747797124617
+      }
+    },
+    "residual_history": {
+      "n": 36,
+      "success": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "rms_cte_m": {
+        "mean": 0.03398097525702664,
+        "std": 0.023389758661332798
+      },
+      "max_cte_m": {
+        "mean": 0.07027610739650259,
+        "std": 0.04155900564620426
+      },
+      "final_error_m": {
+        "mean": 0.0457884770680042,
+        "std": 0.01398908282546374
+      },
+      "terminal_overshoot_m": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "duration_s": {
+        "mean": 12.388888888888888,
+        "std": 2.389593842090896
+      },
+      "progress_fraction": {
+        "mean": 0.9918221095635337,
+        "std": 0.002614596164841821
+      },
+      "mean_controller_ms": {
+        "mean": 1.1069118585331565,
+        "std": 0.09222667999132228
+      }
+    }
+  },
+  "one_step_holdout": {
+    "nominal_mpc": {
+      "vx_rmse_mps": 0.05549091330556324,
+      "vy_rmse_mps": 0.014593305805355622,
+      "yaw_rate_rmse_radps": 0.1431509167744084
+    },
+    "residual_no_history": {
+      "vx_rmse_mps": 0.015578396305477077,
+      "vy_rmse_mps": 0.00794345012255623,
+      "yaw_rate_rmse_radps": 0.06927658709820023
+    },
+    "residual_history": {
+      "vx_rmse_mps": 0.011221617194562399,
+      "vy_rmse_mps": 0.007136388201427743,
+      "yaw_rate_rmse_radps": 0.03716572180701451
+    }
+  },
+  "paired_history_minus_nominal_cte_m": {
+    "mean": -0.008281004693626321,
+    "wins": 26,
+    "n": 36
+  }
+}
