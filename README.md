@@ -6,8 +6,6 @@ A reproducible research prototype examining whether learned corrections to appro
 
 [Ground playback](docs/ground.html) · [3D flight playback](docs/quadrotor.html) · [Project website](docs/index.html)
 
-> Scope: both platforms are simulated. The ground robot is a kinematic command-response surrogate; the quadrotor is a custom NumPy rigid-body simulator with four lagged motors and attitude feedback. No physical robot, external simulator, collision avoidance, certified safety or publication-level novelty is claimed. The models are trained separately, so the experiment demonstrates reuse of a methodology, not zero-shot model transfer. Initial implementation was AI-assisted; independently reproduce and extend the work before describing personal research contributions.
-
 ## Research question
 
 Can a robot learn the difference between its nominal and actual motion response and use that information to improve predictive control? Does recent command history improve prediction? Can online estimation of persistent model error help flight under wind and payload changes?
