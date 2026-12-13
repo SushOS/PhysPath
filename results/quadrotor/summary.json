@@ -1,0 +1,322 @@
+{
+  "config": {
+    "seeds": 3,
+    "samples": 80,
+    "horizon": 15,
+    "dt": 0.1,
+    "paths": [
+      "circle",
+      "helix",
+      "figure_eight"
+    ],
+    "domains": [
+      "calm",
+      "crosswind",
+      "payload",
+      "combined"
+    ],
+    "training_seed": 17,
+    "training_samples": 15360,
+    "holdout_seed": 93,
+    "holdout_samples": 4000,
+    "duration_s": 15.0,
+    "python": "3.13.5",
+    "numpy": "2.3.5"
+  },
+  "models": {
+    "pd": {
+      "n": 36,
+      "success": {
+        "mean": 0.25,
+        "std": 0.43915503282683993
+      },
+      "rms_tracking_m": {
+        "mean": 0.8799628773056454,
+        "std": 0.5730783248425745
+      },
+      "max_tracking_m": {
+        "mean": 1.2903343998702845,
+        "std": 0.8654639299720656
+      },
+      "final_error_m": {
+        "mean": 0.8156401883083091,
+        "std": 0.6119338846559408
+      },
+      "final_speed_mps": {
+        "mean": 0.08860298782094796,
+        "std": 0.0704809719623957
+      },
+      "max_tilt_deg": {
+        "mean": 13.033349083858262,
+        "std": 2.7902811974462933
+      },
+      "envelope_violation": {
+        "mean": 0.2777777777777778,
+        "std": 0.45425676257949793
+      },
+      "thrust_effort": {
+        "mean": 272.35171886505765,
+        "std": 40.83629563694199
+      },
+      "motor_saturation_fraction": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_batch_controller_ms": {
+        "mean": 0.030794364444659564,
+        "std": 0.006899350292224581
+      }
+    },
+    "nominal_mpc": {
+      "n": 36,
+      "success": {
+        "mean": 0.25,
+        "std": 0.43915503282683993
+      },
+      "rms_tracking_m": {
+        "mean": 0.6923926158476191,
+        "std": 0.4522381363126163
+      },
+      "max_tracking_m": {
+        "mean": 0.9680723760666071,
+        "std": 0.6290896804104307
+      },
+      "final_error_m": {
+        "mean": 0.6823419322804145,
+        "std": 0.4867940444272368
+      },
+      "final_speed_mps": {
+        "mean": 0.11683037452366356,
+        "std": 0.07710848233183346
+      },
+      "max_tilt_deg": {
+        "mean": 13.910840504733196,
+        "std": 2.680830060430883
+      },
+      "envelope_violation": {
+        "mean": 0.027777777777777776,
+        "std": 0.16666666666666663
+      },
+      "thrust_effort": {
+        "mean": 272.46686895028313,
+        "std": 41.24674920843166
+      },
+      "motor_saturation_fraction": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_batch_controller_ms": {
+        "mean": 3.9050625844448126,
+        "std": 0.20729883426698673
+      }
+    },
+    "residual_no_history": {
+      "n": 36,
+      "success": {
+        "mean": 0.25,
+        "std": 0.43915503282683993
+      },
+      "rms_tracking_m": {
+        "mean": 0.6009022396316092,
+        "std": 0.35984246174536666
+      },
+      "max_tracking_m": {
+        "mean": 0.8546183335106673,
+        "std": 0.5451172855584254
+      },
+      "final_error_m": {
+        "mean": 0.5860811880205146,
+        "std": 0.3605217372024787
+      },
+      "final_speed_mps": {
+        "mean": 0.13631887118783628,
+        "std": 0.082477102343524
+      },
+      "max_tilt_deg": {
+        "mean": 14.565914863909196,
+        "std": 2.896452573422337
+      },
+      "envelope_violation": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "thrust_effort": {
+        "mean": 272.86530777637853,
+        "std": 41.57764350687228
+      },
+      "motor_saturation_fraction": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_batch_controller_ms": {
+        "mean": 4.736178744444335,
+        "std": 0.2653452888851694
+      }
+    },
+    "residual_history": {
+      "n": 36,
+      "success": {
+        "mean": 0.25,
+        "std": 0.43915503282683993
+      },
+      "rms_tracking_m": {
+        "mean": 0.5375423552789035,
+        "std": 0.31147327129307706
+      },
+      "max_tracking_m": {
+        "mean": 0.8213242603582097,
+        "std": 0.5341981795204606
+      },
+      "final_error_m": {
+        "mean": 0.5102577852651444,
+        "std": 0.31299229450532384
+      },
+      "final_speed_mps": {
+        "mean": 0.13275582524571805,
+        "std": 0.09527608831730022
+      },
+      "max_tilt_deg": {
+        "mean": 14.405848259094995,
+        "std": 2.8946364769629804
+      },
+      "envelope_violation": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "thrust_effort": {
+        "mean": 273.0162965233427,
+        "std": 41.80969443679519
+      },
+      "motor_saturation_fraction": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_batch_controller_ms": {
+        "mean": 4.973752479999374,
+        "std": 0.2189973767381103
+      }
+    },
+    "nominal_adaptive": {
+      "n": 36,
+      "success": {
+        "mean": 0.5,
+        "std": 0.50709255283711
+      },
+      "rms_tracking_m": {
+        "mean": 0.2670342168296452,
+        "std": 0.1658092714074527
+      },
+      "max_tracking_m": {
+        "mean": 0.5845366078474448,
+        "std": 0.440824197389553
+      },
+      "final_error_m": {
+        "mean": 0.16950730534744426,
+        "std": 0.14909573823869662
+      },
+      "final_speed_mps": {
+        "mean": 0.1912918833896237,
+        "std": 0.1743267562259629
+      },
+      "max_tilt_deg": {
+        "mean": 16.7015382401356,
+        "std": 3.322372458037718
+      },
+      "envelope_violation": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "thrust_effort": {
+        "mean": 275.9130099215564,
+        "std": 43.95419770815358
+      },
+      "motor_saturation_fraction": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_batch_controller_ms": {
+        "mean": 4.15717096888904,
+        "std": 0.09879282147363441
+      }
+    },
+    "residual_adaptive": {
+      "n": 36,
+      "success": {
+        "mean": 0.6111111111111112,
+        "std": 0.49441323247304414
+      },
+      "rms_tracking_m": {
+        "mean": 0.21285275059700715,
+        "std": 0.13676716822234503
+      },
+      "max_tracking_m": {
+        "mean": 0.502464312657434,
+        "std": 0.44455315506220927
+      },
+      "final_error_m": {
+        "mean": 0.10787264763526966,
+        "std": 0.08854259206545458
+      },
+      "final_speed_mps": {
+        "mean": 0.20233530626630145,
+        "std": 0.1797487572896513
+      },
+      "max_tilt_deg": {
+        "mean": 16.192352831795862,
+        "std": 3.1266688603243127
+      },
+      "envelope_violation": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "thrust_effort": {
+        "mean": 274.98448203693033,
+        "std": 43.20201126619495
+      },
+      "motor_saturation_fraction": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_batch_controller_ms": {
+        "mean": 4.918927824444761,
+        "std": 0.40457150758518035
+      }
+    }
+  },
+  "one_step_holdout": {
+    "nominal_mpc": {
+      "acceleration_rmse_mps2": 0.4175423798332754,
+      "axis_rmse_mps2": [
+        0.3835585146120568,
+        0.37609153459290456,
+        0.4842137341573984
+      ]
+    },
+    "residual_no_history": {
+      "acceleration_rmse_mps2": 0.3888818158364146,
+      "axis_rmse_mps2": [
+        0.369184970624904,
+        0.3649003394225126,
+        0.4292288431812393
+      ]
+    },
+    "residual_history": {
+      "acceleration_rmse_mps2": 0.29900763684175474,
+      "axis_rmse_mps2": [
+        0.27965388389337487,
+        0.2827125133437977,
+        0.33178915095472294
+      ]
+    }
+  },
+  "paired_history_minus_nominal_rms_m": {
+    "mean": -0.1548502605687156,
+    "wins": 20,
+    "n": 36
+  },
+  "paired_adaptive_learned_minus_adaptive_nominal_rms_m": {
+    "mean": -0.05418146623263806,
+    "wins": 30,
+    "n": 36
+  }
+}

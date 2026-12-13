@@ -1,2 +1,2 @@
-"""PhysPath: reproducible planar robot path tracking experiments."""
-__version__ = '0.1.0'
+"""PhysPath: reproducible predictive control across robotic platforms."""
+__version__ = '0.2.0'
